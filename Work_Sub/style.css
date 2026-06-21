@@ -1,0 +1,41 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #e5e5e5 !important;
+}
+
+main {
+  background: #e5e5e5;
+  flex-basis: 2000px;
+}
+
+.card-header {
+  font-family: "Istok Web", sans-serif;
+}
+
+.card-text {
+  font-family: "Istok Web", sans-serif;
+}
+
+.area {
+  /* width: 1280px;
+  height: 832px; */
+  background: #e5e5e5;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  /* テキストを画面中央に表示 */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  /* スクロールスナップの設定 */
+  height: 100vh;
+  width: 100vw;
+  scroll-snap-align: start;
+}
